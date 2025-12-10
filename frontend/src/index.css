@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.typing-dots {
+  display: inline-flex;
+  gap: 0.2rem;
+}
+.typing-dots span {
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  background-color: #9ca3af;
+  animation: typing-pulse 1s infinite;
+}
+@keyframes typing-pulse {
+  0%, 100% { transform: scale(0.95); opacity: 0.6; }
+  50% { transform: scale(1); opacity: 1; }
+}
+
+.fade-in {
+  animation: fadein 300ms ease-out;
+}
+.bounce-in {
+  animation: bouncein 250ms ease-out;
+}
